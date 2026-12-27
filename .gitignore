@@ -1,0 +1,10 @@
+.DS_Store
+*.test
+coverage.out
+/http-poll
+/mock-service
+.env
+
+__pycache__/
+*.pyc
+/nrgkick-connect-local

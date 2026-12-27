@@ -1,0 +1,39 @@
+=== RUN   TestLocalMQTTBroker
+--- PASS: TestLocalMQTTBroker (0.35s)
+=== RUN   TestPairedReadExactUnitsAndNoPartial
+--- PASS: TestPairedReadExactUnitsAndNoPartial (0.61s)
+=== RUN   TestIdentityTimestampAndMissingDataGates
+=== RUN   TestIdentityTimestampAndMissingDataGates/wrong-mac
+=== RUN   TestIdentityTimestampAndMissingDataGates/offline
+=== RUN   TestIdentityTimestampAndMissingDataGates/stale
+=== RUN   TestIdentityTimestampAndMissingDataGates/future
+=== RUN   TestIdentityTimestampAndMissingDataGates/null-current
+=== RUN   TestIdentityTimestampAndMissingDataGates/wrong-count
+=== RUN   TestIdentityTimestampAndMissingDataGates/message-error
+=== RUN   TestIdentityTimestampAndMissingDataGates/no-power
+=== RUN   TestIdentityTimestampAndMissingDataGates/settings-disconnected
+=== RUN   TestIdentityTimestampAndMissingDataGates/settings-no-charging
+=== RUN   TestIdentityTimestampAndMissingDataGates/settings-old
+=== RUN   TestIdentityTimestampAndMissingDataGates/optional-missing
+=== RUN   TestIdentityTimestampAndMissingDataGates/zero-payload
+--- PASS: TestIdentityTimestampAndMissingDataGates (2.43s)
+    --- PASS: TestIdentityTimestampAndMissingDataGates/wrong-mac (0.00s)
+    --- PASS: TestIdentityTimestampAndMissingDataGates/offline (0.00s)
+    --- PASS: TestIdentityTimestampAndMissingDataGates/stale (0.00s)
+    --- PASS: TestIdentityTimestampAndMissingDataGates/future (0.00s)
+    --- PASS: TestIdentityTimestampAndMissingDataGates/null-current (0.30s)
+    --- PASS: TestIdentityTimestampAndMissingDataGates/wrong-count (0.30s)
+    --- PASS: TestIdentityTimestampAndMissingDataGates/message-error (0.00s)
+    --- PASS: TestIdentityTimestampAndMissingDataGates/no-power (0.30s)
+    --- PASS: TestIdentityTimestampAndMissingDataGates/settings-disconnected (0.30s)
+    --- PASS: TestIdentityTimestampAndMissingDataGates/settings-no-charging (0.30s)
+    --- PASS: TestIdentityTimestampAndMissingDataGates/settings-old (0.30s)
+    --- PASS: TestIdentityTimestampAndMissingDataGates/optional-missing (0.31s)
+    --- PASS: TestIdentityTimestampAndMissingDataGates/zero-payload (0.31s)
+=== RUN   TestSDKDiscoveryBindingRotationRecovery
+2026/12/28 03:34:26 WARN upstream poll or mapping unavailable
+--- PASS: TestSDKDiscoveryBindingRotationRecovery (1.22s)
+=== RUN   TestReadOnlyTransportAndConfig
+--- PASS: TestReadOnlyTransportAndConfig (0.00s)
+PASS
+ok  	github.com/ThingsPanel/thingspanel-connector-nrgkick-connect-local	(cached)

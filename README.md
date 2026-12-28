@@ -29,3 +29,6 @@ CGO_ENABLED=0 GOOS=linux GOARCH=arm64 go build -o /tmp/nrgkick-arm64 .
 ```
 
 使用实际 SDK HTTP 发现/表单、mock 授权平台和临时本机 loopback Mosquitto，不触及真实设备。UID 非 root 镜像候选；正式平台及真机尚需按设备固件核对身份、时钟、权限、数据方向、在线离线、MQTT ACL、真实绑定/读回/解绑。来源、许可证和阶段见 [docs/sources.md](docs/sources.md)、[docs/acceptance.md](docs/acceptance.md)、[LICENSE_SCOPE.md](LICENSE_SCOPE.md)。公开代码不代表正式镜像、平台或资源中心批准。
+
+## 1.0.1 stock-installer compatibility candidate
+Test-only candidate based on accepted licensed source 0f54c98af10be388e013fb6e94875ccfc2cf9986; not a release. Nonroot runtime UID:GID 65534:65534 for stock v1.4.10 importer. Operator must explicitly configure NRGKICK_ALLOWED_CIDRS with authorized destination CIDR(s) before installing; no default and universal /0 forbidden. Read-only data scope and license notices unchanged. Synthetic platform evidence and physical hardware acceptance remain distinct.

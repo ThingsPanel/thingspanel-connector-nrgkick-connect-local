@@ -4,9 +4,9 @@ metadata:
   name: nrgkick-connect-local
   displayName: NRGkick Connect 旧代本地充电监测
   connectorKey: nrgkick-connect-local
-  version: "1.0.0"
+  version: "1.0.1"
 spec:
-  image: registry.example.com/thingspanel/nrgkick-connect-local:1.0.0
+  image: registry.example.com/thingspanel/nrgkick-connect-local:1.0.1
   httpPort: 9001
   healthCheckPath: /health
   mqttTopicPrefix: "plugin/nrgkick-connect-local/"
@@ -17,7 +17,7 @@ spec:
   envVars:
     LOG_LEVEL: info
     SERVICE_SYNC_INTERVAL: "60s"
-    NRGKICK_ALLOWED_CIDRS: "192.0.2.31/32"
+    NRGKICK_ALLOWED_CIDRS: ""
   resources:
     cpuRequest: "100m"
     memoryRequest: "64Mi"
